@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage",
-            exact: "8.5.0-release.5"
+            exact: "8.5.0-release.6"
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ADGPangleAdapter",
-            url: "https://github.com/AdGeneration/ADG-Pangle-iOS-Adapter/releases/download/8.5.500/ADGPangle.xcframework.zip",
-            checksum: "cf9f84c337dc00212fdc4de162e01d91a239c8fb5c628d749f6a3db916c1dbcf"
+            url: "https://github.com/AdGeneration/ADG-Pangle-iOS-Adapter/releases/download/8.5.600/ADGPangle.xcframework.zip",
+            checksum: "2a7736298521f8d8c4dbf0667068f3cf9fc15aa13cd1b94c2f88c875ddfdd81c"
         ),
     ]
 )
